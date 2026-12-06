@@ -3,3 +3,9 @@ dist
 public/mediapipe
 .vercel
 .DS_Store
+
+# personal source photos
+IMG_*.jpg
+IMG_*.jpeg
+IMG_*.png
+IMG_*.heic
